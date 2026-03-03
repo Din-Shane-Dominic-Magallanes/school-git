@@ -10,6 +10,13 @@ app.get('/', (req, res) => {
     res.send('Hello from Express')
 })
 
+app.post('/message', (req, res ) => {
+    const {name, message} = req.body
+
+    console.log('New Message')
+    res.json({ message : 'Thank you for the message' })
+})
+
 app.get('/about', (req, res) => {
     res.send('This is the about page')
 })
